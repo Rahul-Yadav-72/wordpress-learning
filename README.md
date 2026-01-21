@@ -50,7 +50,7 @@ This project is created for learning and practicing WordPress development concep
 
 \## Author
 
-Rahul Yadav
+Rahul Kumar Yadav
 
 
 

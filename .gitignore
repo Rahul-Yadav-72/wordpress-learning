@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Composer
+/vendor/
+
+# WordPress core
+wp-admin/
+wp-includes/
+wp-content/uploads/
+
+# WordPress config
+wp-config.php
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.iml
